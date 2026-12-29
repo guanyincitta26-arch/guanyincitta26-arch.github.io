@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Budget: Privacy Policy</title>
-<meta name="description" content="How Budget protects your privacy: no account, no tracking, no analytics, and no ads. Everything you enter stays on your phone.">
+<title>Budget Privacy Policy: your budget stays on your phone</title>
+<meta name="description" content="How Budget protects your privacy: no account, no bank login, no ads and no tracking. What you enter is stored on your phone.">
 <link rel="canonical" href="https://budget.mindfuldesignstore.com/privacy-policy.html">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <style>
@@ -17,104 +17,115 @@
 </style>
 <style>
   :root{
-    --bg:#F6F1E8; --surface:#FFFFFF; --ink:#33302E; --muted:#6E6A66;
-    --border:#E7E2D8; --accent:#856320; --accentT:#F4EAD3;
+    --bg:#F6F1E8; --surface:#FFFFFF; --ink:#33302E; --muted:#625E5A;
+    --border:#E7E2D8; --accent:#7A5A1A; --accentT:#F4EAD3;
   }
   *{box-sizing:border-box;}
   body{margin:0;background:var(--bg);color:var(--ink);
     font-family:'DM Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
-    line-height:1.62;-webkit-font-smoothing:antialiased;}
+    font-size:16.5px;line-height:1.62;-webkit-font-smoothing:antialiased;}
   .wrap{max-width:720px;margin:0 auto;padding:56px 22px 80px;}
-  .brand{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:14px;letter-spacing:.3px;color:var(--accent);margin-bottom:22px;}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:14px;letter-spacing:.3px;color:var(--accent);margin-bottom:22px;}
   .brand .dot{width:22px;height:22px;border-radius:7px;background:var(--accent);display:inline-block;}
-  h1{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:38px;line-height:1.12;letter-spacing:-.5px;margin:0 0 10px;}
-  .lead{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:20px;color:var(--ink);margin:0 0 6px;}
-  .eff{font-size:14px;color:var(--muted);margin:0 0 18px;}
-  p{margin:0 0 14px;}
-  ul{list-style:none;padding:0;margin:18px 0;display:flex;flex-wrap:wrap;gap:8px;}
-  ul li{font-size:13px;font-weight:600;color:var(--accent);background:var(--accentT);border-radius:999px;padding:7px 13px;}
-  h2{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:22px;margin:34px 0 8px;padding-top:22px;border-top:1px solid var(--border);}
-  a{color:var(--accent);}
-  .home{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--accent);background:var(--accentT);border-radius:999px;padding:9px 16px 9px 13px;text-decoration:none;transition:background-color .2s,transform .2s;}
-  .home:hover{background:#EFE0BF;transform:translateX(-2px);}
-  .home:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
-  .home--top{display:flex;width:fit-content;margin-bottom:28px;}
+  h1{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:38px;line-height:1.12;letter-spacing:-.5px;margin:0 0 12px;}
+  h2{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:24px;line-height:1.25;margin:44px 0 12px;padding-top:26px;border-top:1px solid var(--border);scroll-margin-top:12px;}
+  h2.mini{font-family:inherit;font-size:16.5px;font-weight:700;margin:0 0 6px;padding:0;border:0;}
+  p{margin:0 0 12px;}
+  .lead{font-size:18px;color:var(--ink);margin:0 0 18px;max-width:56ch;}
+  summary .small{white-space:nowrap;}
+  .small{font-size:14.5px;color:var(--muted);}
+  a{color:var(--accent);text-underline-offset:3px;}
+  a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+  h2.ask{font-family:inherit;font-size:16px;font-weight:700;margin:28px 0 6px;padding:0;border:0;}
+  .links{list-style:none;padding:0;margin:0;}
+  .links li{margin:0;}
+  .links a{display:inline-flex;align-items:center;min-height:44px;}
+  .topics{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:8px 0 0;}
+  .topics li{margin:0;}
+  .topics a{display:inline-flex;align-items:center;min-height:44px;font-size:14.5px;font-weight:600;color:var(--accent);background:var(--accentT);border-radius:999px;padding:8px 16px;text-decoration:none;}
+  .topics a:hover{background:#EFE0BF;}
+  details{background:var(--surface);border:1px solid var(--border);border-radius:16px;margin:10px 0;}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:14px 20px;font-weight:700;border-radius:16px;}
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";flex:none;font-size:22px;font-weight:500;line-height:1;color:var(--accent);}
+  details[open] summary::after{content:"\2212";}
+  .a{padding:0 20px 18px;}
+  .a > :last-child{margin-bottom:0;}
+  ol,.a ul,.plain{margin:0 0 12px;padding-left:22px;}
+  li{margin:0 0 6px;}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px;margin:14px 0;}
+  .card > :last-child{margin-bottom:0;}
+  .btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;}
+  .btn:hover{background:#1E1510;}
+  .home{display:flex;width:fit-content;align-items:center;gap:8px;min-height:44px;font-size:14px;font-weight:600;color:var(--accent);background:var(--accentT);border-radius:999px;padding:9px 16px 9px 13px;text-decoration:none;}
+  .home:hover{background:#EFE0BF;}
+  .home--top{margin-bottom:28px;}
   .home--bottom{margin-top:36px;}
-  .foot{margin-top:40px;padding-top:20px;border-top:1px solid var(--border);font-size:13px;color:var(--muted);}
-  @media (max-width:520px){ h1{font-size:31px;} .wrap{padding:40px 18px 64px;} }
+  .foot{margin-top:40px;padding-top:20px;border-top:1px solid var(--border);font-size:14px;color:var(--muted);}
+  @media (max-width:520px){ h1{font-size:31px;} .wrap{padding:36px 18px 64px;} }
 </style>
 </head>
 <body>
   <main class="wrap">
     <a class="home home--top" href="./"><span aria-hidden="true">&larr;</span>Back to Budget home</a>
-    <div class="brand"><span class="dot"></span>Budget · Privacy Policy</div>
-    <h1>Budget: Privacy Policy</h1>
-    <p class="lead">Your data stays on your phone.</p>
-    <p class="eff">Effective 29 December 2026</p>
-    <p>Budget is a personal budgeting app built to be private by design. It has no account, no cloud, and no tracking. Everything you enter is stored on your device.</p>
-    <ul>
-      <li>No account or sign-in</li>
-      <li>No data collected</li>
-      <li>Works without the internet</li>
-      <li>No ads or trackers</li>
-    </ul>
+    <div class="brand"><span class="dot"></span>Budget</div>
+    <h1>Privacy Policy</h1>
+    <p class="small">Effective 29 December 2026</p>
+    <p class="lead">What you enter in Budget is stored on your phone. We never see it.</p>
+    <div class="card">
+      <h2 class="mini">The short version</h2>
+      <ul class="plain">
+        <li>No account, no sign-in and no bank login</li>
+        <li>No ads, no analytics and no tracking</li>
+        <li>We don&rsquo;t collect, sell or share your budget information</li>
+        <li>Photos, files and your voice are never sent to us</li>
+        <li>You can export or delete your information whenever you like</li>
+      </ul>
+    </div>
+    <p>This policy covers the Budget app on iPhone and Android, and this website. Some features are only on certain phones or versions, and we say so where it matters.</p>
 
-    <h2>We do not collect anything</h2>
-    <p>Budget does not collect, transmit, sell, or share any personal information. There are no user accounts and no servers that hold your data. The information you enter stays on your device, unless you export it yourself or your phone's own backup includes it.</p>
+    <h2>What Budget stores on your phone</h2>
+    <p>Budget stores what you choose to add: accounts and balances, spending, income, categories, budgets, bills, savings goals, debts, reminders and notes. It also keeps settings, such as your name, currency and appearance.</p>
+    <p>The name can be anything you like. We have no server that holds your budget, so none of this comes to us.</p>
 
-    <h2>Information the app collects</h2>
-    <p>None. Budget works without an account and does not ask for your name of record, email, phone number, or any identifier. The budgeting details you type in (transactions, categories, accounts, savings goals, debts, bills, reminders, and notes) are stored only in a local database on your device. This data is never sent to the developer or any third party.</p>
+    <h2>The camera, files, microphone and Siri</h2>
+    <p>Scanning, Say it and Siri are optional and only on iPhone, from version 1.4.0. You can always type things in instead.</p>
+    <ul class="plain"><li><b>Camera:</b> used only when you choose to scan a receipt or bill. The words are read on your iPhone. Budget doesn&rsquo;t keep the photo or send it anywhere.</li><li><b>PDFs and screenshots:</b> Budget sees only the one you pick, never the rest of your files or photos. It&rsquo;s read on your iPhone, and Budget doesn&rsquo;t keep a copy.</li><li><b>Microphone:</b> used only after you tap Say it, on iOS 26 or later. Your words are recognised on your iPhone. Your voice isn&rsquo;t saved or sent anywhere.</li><li><b>Siri:</b> if you ask Siri to log spending, Apple handles what you say under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s privacy policy</a>. Budget receives only the words, on your iPhone, never a recording.</li></ul>
+    <p>Your iPhone asks before Budget can use the camera or microphone. You can turn either off at any time in your iPhone&rsquo;s Settings.</p>
+    <p>You check what was read or heard before you save it. A scanned bill can include the bank account and reference to pay. If you save them, they are stored on your phone with the bill. Budget is designed not to keep card numbers, so please don&rsquo;t type them in.</p>
 
-    <h2>Where your data lives</h2>
-    <p>All app data is saved locally on your phone (iPhone or Android) in the phone's own on-device storage. The app has no backend and makes no network calls to move your financial data. Budget works without the internet. You only need a connection for things Apple or Google provide, such as starting the free trial, buying or restoring the unlock, or downloading a language file for Say it. Your settings, such as the name and currency you choose and your Appearance choice, are kept on your phone in the same way.</p>
+    <h2>Reminders</h2>
+    <p>If you turn on a reminder, your phone schedules the notification itself. Nothing is sent to us. You can turn notifications off in your phone&rsquo;s settings.</p>
 
-    <h2>No analytics, ads, or tracking</h2>
-    <p>Budget contains no advertising, no analytics or crash-reporting SDKs, and no third-party tracking technologies. Nothing about how you use the app is recorded or reported. Because nothing is collected, nothing is tracked across apps or websites.</p>
+    <h2>Backups</h2>
+    <p><b>Backups you export.</b> You choose where the file goes, and we never receive it. It&rsquo;s a readable file with your money records in it, so keep it somewhere private.</p>
+    <p><b>Your phone&rsquo;s own backup.</b> If you use iCloud Backup, or back up your iPhone to a computer, that copy may include Budget&rsquo;s information. That is between you and Apple, and you control it in your iPhone&rsquo;s Settings. On Android, Budget is set not to be included in Google&rsquo;s automatic backup.</p>
 
-    <h2>Reminders stay local</h2>
-    <p>If you turn on a reminder for a bill or calendar item, the app schedules a local notification using your phone's own notification system. This does not use a push server, and no reminder content is sent anywhere. You can turn off notification permission at any time in your phone's Settings.</p>
+    <h2>When Budget uses the internet</h2>
+    <p>You can use Budget every day without the internet. It connects only for:</p>
+    <ul class="plain"><li><b>Say it, on iPhone:</b> the first time, your iPhone may download a language file from Apple.</li><li><b>The App Store or Google Play:</b> to download or update Budget, start the free trial, buy or restore the Lifetime Unlock, or rate the app. When Budget opens, it also checks your unlock and its price with the store. Your budget information is never included. Apple or Google handles the payment, and we never see your card details. See <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s privacy policy</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&rsquo;s privacy policy</a>.</li><li><b>App update checks, in version 1.1.0 and earlier only:</b> when Budget opens, it may check for a newer version of the app with Expo, a service used to build it. Expo can see your phone&rsquo;s internet address, the type of phone system and a random number for that installation. Your budget information is never included. Version 1.4.0 and later don&rsquo;t make this check. See <a href="https://expo.dev/privacy" target="_blank" rel="noopener">Expo&rsquo;s privacy policy</a>.</li></ul>
 
-    <h2>Scanning receipts and bills</h2>
-    <p>On iPhone, from version 1.4.0, you can scan a receipt or a paper bill instead of typing it in. Budget uses the camera only when you choose to scan, and your iPhone asks for your permission first. The words are read on your iPhone. The photo is not saved by Budget or sent anywhere.</p>
-    <p>You can also add a bill from a PDF or a screenshot. Budget sees only the one file or picture you pick, never the rest of your files or photos. It is read on your iPhone, and Budget does not keep a copy.</p>
-    <p>Budget fills in what it can read, such as the shop or company, the amount and the date. For a bill, this can include the bank account and reference to pay. You can check and change everything, and nothing is added until you tap Save. What you save is stored on your phone with the rest of your entries. Budget is designed not to keep card numbers, so please do not type them in.</p>
-    <p>Scanning is optional. You can turn off the camera at any time in your iPhone's Settings.</p>
+    <h2>This website and emails</h2>
+    <p>This website has no cookies, ads or analytics. It is hosted by GitHub, which records visitors&rsquo; internet addresses to keep its service secure. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub&rsquo;s privacy statement</a>.</p>
+    <p>If you email us, your message and email address arrive in our Gmail inbox. We use them only to help you, and you can ask us to delete them.</p>
 
-    <h2>Say it and the microphone</h2>
-    <p>On iPhones with iOS 26 or later, you can say what you bought. Budget uses the microphone only after you tap Say it, and stops when you finish. Your iPhone asks for your permission first.</p>
-    <p>Your words are recognised on your iPhone, using Apple's own tools. Your voice is not saved or sent anywhere. The first time, your iPhone may download a language file from Apple. Nothing you say is part of that.</p>
-    <p>You see what was heard and can change it before you save. Say it is optional, and you can turn off the microphone at any time in your iPhone's Settings.</p>
+    <h2>Deleting your information</h2>
+    <p>You can delete entries inside Budget, or delete the app to remove everything it stored on that phone.</p>
+    <p>From version 1.4.0, Budget also keeps a copy on your phone so you can undo an import or Welcome Back. It can include entries you later delete. Deleting the app removes it.</p>
+    <p>We have no copy of your budget to delete. Backup files you saved, and your phone&rsquo;s own backups, stay until you delete them.</p>
 
-    <h2>Siri is optional</h2>
-    <p>You can ask Siri to log spending in Budget. Apple handles what you say to Siri, under <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s privacy policy</a>. Siri then passes only the words to Budget on your iPhone, for you to check. Budget never receives a recording of your voice, and nothing is added until you tap Save.</p>
-
-    <h2>Exports are yours to control</h2>
-    <p>Budget lets you export a backup of your data as a file. That file is created on your device and handed to your phone's standard share sheet, where you decide what to do with it: save it, or send it to a destination you choose. The developer never receives your backup.</p>
-
-    <h2>Your phone's own backup</h2>
-    <p>If you use iCloud Backup, or back up your iPhone to a computer, that backup may include Budget's data, as it does for many apps. This is between you and Apple, and you control it in your iPhone's Settings. We never receive it. On Android, Budget is set not to be included in Google's automatic backup.</p>
-
-    <h2>Your relationship with Apple and Google</h2>
-    <p>When you download or update the app, Apple (through the App Store) or Google (through Google Play) may process standard information, such as your account and download activity, under their own policies: <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s privacy policy</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google&rsquo;s privacy policy</a>. That happens between you and them; the app itself receives none of it.</p>
-
-    <h2>Payments</h2>
-    <p>Budget is free to download, and every feature is free for 14 days. If you choose to buy the one-time Lifetime Unlock, the payment is handled entirely by Apple (through the App Store) or Google (through Google Play). Budget never sees your card or account details. To check whether you have the unlock, the app asks the App Store or Google Play on your phone, and nothing about your budget is ever shared.</p>
-
-    <h2>Children&rsquo;s privacy</h2>
-    <p>Budget is rated 4+ on the App Store and does not collect data from anyone, including children. No personal information is gathered from users of any age.</p>
-
-    <h2>You are always in control</h2>
-    <p>Because your data is stored on your device, you can remove it at any time by deleting entries within the app or by deleting the app, which erases its on-device database. We hold nothing for you to ask us to delete. Any backup files you saved, and your phone's own backups, are yours to keep or delete.</p>
+    <h2>Children</h2>
+    <p>Budget is not aimed at children, and we don&rsquo;t knowingly collect personal information from them.</p>
 
     <h2>Changes to this policy</h2>
-    <p>If this policy changes, the updated version will appear on this page with a new effective date. Because the app collects no data, any changes are expected to be minor clarifications.</p>
+    <p>If anything changes, we&rsquo;ll update this page and the date at the top.</p>
 
-    <h2>Contact</h2>
-    <p>Questions about privacy or this policy? Email <a href="mailto:guanyincitta26@gmail.com">guanyincitta26@gmail.com</a> and I will be glad to help.</p>
+    <h2>Questions</h2>
+    <p>Email <a href="mailto:guanyincitta26@gmail.com?subject=Budget%20privacy">guanyincitta26@gmail.com</a> and I&rsquo;ll be glad to help.</p>
 
     <a class="home home--bottom" href="./"><span aria-hidden="true">&larr;</span>Back to Budget home</a>
 
-    <p class="foot">Budget &middot; A calm, private budgeting app. This policy applies to the Budget app on iPhone and Android.</p>
+    <p class="foot">Budget Privacy Policy &middot; <a href="support.html">Help &amp; Support</a></p>
   </main>
 </body>
 </html>

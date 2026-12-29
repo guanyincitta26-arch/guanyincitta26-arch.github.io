@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Budget: Help &amp; Support</title>
-<meta name="description" content="Help with Budget, the calm, private money tracker for iPhone and Android: backups, moving to a new phone, and how to get in touch.">
+<title>Budget Help and Support: backups, free trial, new phone</title>
+<meta name="description" content="Simple help for Budget on iPhone and Android: adding spending, bills, backups, moving to a new phone, the free trial and refunds.">
 <link rel="canonical" href="https://budget.mindfuldesignstore.com/support.html">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <style>
@@ -17,137 +17,337 @@
 </style>
 <style>
   :root{
-    --bg:#F6F1E8; --surface:#FFFFFF; --ink:#33302E; --muted:#6E6A66;
-    --border:#E7E2D8; --accent:#856320; --accentT:#F4EAD3;
+    --bg:#F6F1E8; --surface:#FFFFFF; --ink:#33302E; --muted:#625E5A;
+    --border:#E7E2D8; --accent:#7A5A1A; --accentT:#F4EAD3;
   }
   *{box-sizing:border-box;}
   body{margin:0;background:var(--bg);color:var(--ink);
     font-family:'DM Sans',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
-    line-height:1.6;-webkit-font-smoothing:antialiased;}
+    font-size:16.5px;line-height:1.62;-webkit-font-smoothing:antialiased;}
   .wrap{max-width:720px;margin:0 auto;padding:56px 22px 80px;}
-  .brand{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:14px;letter-spacing:.3px;color:var(--accent);margin-bottom:22px;}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:14px;letter-spacing:.3px;color:var(--accent);margin-bottom:22px;}
   .brand .dot{width:22px;height:22px;border-radius:7px;background:var(--accent);display:inline-block;}
-  h1{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:38px;line-height:1.12;letter-spacing:-.5px;margin:0 0 14px;}
-  .lead{font-size:17px;color:var(--muted);margin:0 0 8px;max-width:56ch;}
-  .pills{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 8px;}
-  .pill{font-size:12.5px;font-weight:600;color:var(--accent);background:var(--accentT);border-radius:999px;padding:6px 12px;}
-  h2{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:24px;margin:44px 0 8px;padding-top:22px;border-top:1px solid var(--border);}
-  .q{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px 20px;margin:14px 0;}
-  .q h3{margin:0 0 6px;font-size:16.5px;font-weight:700;color:var(--ink);}
-  .q p{margin:0;color:var(--ink);}
-  .q p + p{margin-top:10px;}
-  .contact{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px 20px;margin:14px 0;}
-  .contact h3{margin:0 0 6px;font-size:16.5px;font-weight:700;}
-  .contact p{margin:0;color:var(--muted);}
-  a{color:var(--accent);}
-  .home{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--accent);background:var(--accentT);border-radius:999px;padding:9px 16px 9px 13px;text-decoration:none;transition:background-color .2s,transform .2s;}
-  .home:hover{background:#EFE0BF;transform:translateX(-2px);}
-  .home:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
-  .home--top{display:flex;width:fit-content;margin-bottom:28px;}
+  h1{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:38px;line-height:1.12;letter-spacing:-.5px;margin:0 0 12px;}
+  h2{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:24px;line-height:1.25;margin:44px 0 12px;padding-top:26px;border-top:1px solid var(--border);scroll-margin-top:12px;}
+  h2.mini{font-family:inherit;font-size:16.5px;font-weight:700;margin:0 0 6px;padding:0;border:0;}
+  p{margin:0 0 12px;}
+  .lead{font-size:18px;color:var(--ink);margin:0 0 18px;max-width:56ch;}
+  summary .small{white-space:nowrap;}
+  .small{font-size:14.5px;color:var(--muted);}
+  a{color:var(--accent);text-underline-offset:3px;}
+  a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+  h2.ask{font-family:inherit;font-size:16px;font-weight:700;margin:28px 0 6px;padding:0;border:0;}
+  .links{list-style:none;padding:0;margin:0;}
+  .links li{margin:0;}
+  .links a{display:inline-flex;align-items:center;min-height:44px;}
+  .topics{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:8px 0 0;}
+  .topics li{margin:0;}
+  .topics a{display:inline-flex;align-items:center;min-height:44px;font-size:14.5px;font-weight:600;color:var(--accent);background:var(--accentT);border-radius:999px;padding:8px 16px;text-decoration:none;}
+  .topics a:hover{background:#EFE0BF;}
+  details{background:var(--surface);border:1px solid var(--border);border-radius:16px;margin:10px 0;}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:14px 20px;font-weight:700;border-radius:16px;}
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";flex:none;font-size:22px;font-weight:500;line-height:1;color:var(--accent);}
+  details[open] summary::after{content:"\2212";}
+  .a{padding:0 20px 18px;}
+  .a > :last-child{margin-bottom:0;}
+  ol,.a ul,.plain{margin:0 0 12px;padding-left:22px;}
+  li{margin:0 0 6px;}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:20px;margin:14px 0;}
+  .card > :last-child{margin-bottom:0;}
+  .btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;}
+  .btn:hover{background:#1E1510;}
+  .home{display:flex;width:fit-content;align-items:center;gap:8px;min-height:44px;font-size:14px;font-weight:600;color:var(--accent);background:var(--accentT);border-radius:999px;padding:9px 16px 9px 13px;text-decoration:none;}
+  .home:hover{background:#EFE0BF;}
+  .home--top{margin-bottom:28px;}
   .home--bottom{margin-top:36px;}
-  .foot{margin-top:44px;padding-top:20px;border-top:1px solid var(--border);font-size:13px;color:var(--muted);}
-  @media (max-width:520px){ h1{font-size:31px;} .wrap{padding:40px 18px 64px;} }
+  .foot{margin-top:40px;padding-top:20px;border-top:1px solid var(--border);font-size:14px;color:var(--muted);}
+  @media (max-width:520px){ h1{font-size:31px;} .wrap{padding:36px 18px 64px;} }
 </style>
 </head>
 <body>
   <main class="wrap">
     <a class="home home--top" href="./"><span aria-hidden="true">&larr;</span>Back to Budget home</a>
     <div class="brand"><span class="dot"></span>Budget</div>
-    <h1>Budget: Help &amp; Support</h1>
-    <p class="lead">A calm, private place for your money. Here is how to get the most out of it, and how to reach a real person if you are stuck.</p>
-    <div class="pills"><span class="pill">On-device &amp; private</span><span class="pill">No account</span><span class="pill">No ads</span></div>
+    <h1>Help &amp; Support</h1>
+    <p class="lead">Find a quick answer below, or email me. I read every message.</p>
+    <a class="btn" href="mailto:guanyincitta26@gmail.com?subject=Help%20with%20Budget">Email support</a>
+    <h2 class="ask">Quick answers</h2>
+    <ul class="links">
+      <li><a href="#cant-add">Why can&rsquo;t I add anything new?</a></li>
+      <li><a href="#new-phone">How do I move to a new phone?</a></li>
+      <li><a href="#restore">How do I restore my unlock?</a></li>
+    </ul>
+    <h2 class="ask">All topics</h2>
+    <ul class="topics">
+      <li><a href="#start">Getting started</a></li>
+      <li><a href="#bills">Budget and bills</a></li>
+      <li><a href="#savings">Savings and debt</a></li>
+      <li><a href="#backup">Backup and new phone</a></li>
+      <li><a href="#trial">Free trial and payment</a></li>
+      <li><a href="#new">Scan, Say it and Search</a></li>
+    </ul>
 
-    <h2>Common questions</h2>
+    <h2 id="start">Getting started</h2>
+      <details>
+      <summary><span>How do I set up Budget?</span></summary>
+      <div class="a">
+        <ol>
+          <li>In <b>Settings</b>, open <b>Accounts</b>. Tap <b>Everyday</b>, or <b>New account</b>, and enter how much is in it today.</li>
+          <li>In <b>Settings</b>, open <b>Categories</b>, tap one and give it a monthly budget. From version 1.4.0 it&rsquo;s called <b>Categories &amp; Budget</b>.</li>
+          <li>Add the bills and income that repeat.</li>
+        </ol>
+        <p>There&rsquo;s no need to do it all at once. One account is enough to begin. Budget never connects to your bank, so your balances are the amounts you enter.</p>
+      </div>
+      </details>
+      <details id="cant-add">
+      <summary><span>Why can&rsquo;t I add anything new?</span></summary>
+      <div class="a">
+        <p>Your free trial may not have started yet, or it may have ended. Open <b>Settings</b>, then <b>Budget Lifetime</b>, to start your trial or unlock Budget.</p>
+        <p>Everything you&rsquo;ve already added is still there to view, edit and export.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I add spending or income?</span></summary>
+      <div class="a">
+        <ol>
+          <li>Open <b>Activity</b> and tap <b>Log</b>.</li>
+          <li>Choose <b>Expense</b> or <b>Income</b>, and enter the amount.</li>
+          <li>Choose an account, and a category if it&rsquo;s spending. Then tap <b>Save entry</b>.</li>
+        </ol>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I move money between my accounts?</span></summary>
+      <div class="a">
+        <p>Open <b>Activity</b>, tap <b>Log</b> and choose <b>Transfer</b>. Pick where the money comes from and where it goes. This only updates your records in Budget. It doesn&rsquo;t move real money.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I change or remove an entry?</span></summary>
+      <div class="a">
+        <p>Open <b>Activity</b> and tap the entry. Change what you need and tap <b>Save changes</b>, or tap <b>Remove entry</b>.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I see another month?</span></summary>
+      <div class="a">
+        <p>Use the arrows beside the month on Home, Budget or Activity.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I switch to dark mode?</span></summary>
+      <div class="a">
+        <p>Open <b>Settings</b>, find <b>Appearance</b> and choose System, Light or Dark. System follows your phone.</p>
+      </div>
+      </details>
 
-    <div class="q">
-      <h3>How do I log an expense, income, or transfer?</h3>
-      <p>On the Home screen there is a Log button. Tap it, choose Expense, Income, or Transfer, enter the amount, pick a category and account, give it a name, and save. Your dashboard, budget, and charts update instantly.</p>
-    </div>
+    <h2 id="bills">Budget and bills</h2>
+      <details>
+      <summary><span>How do I see what I have left to spend?</span></summary>
+      <div class="a">
+        <p>Open <b>Budget</b> to see what&rsquo;s left in each category you&rsquo;ve given a monthly budget. A bill counts once you tick it as paid.</p>
+        <p>From version 1.4.0, Home also shows <b>Left to spend</b>: your whole monthly budget minus what you&rsquo;ve spent this month.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I add a bill or income that repeats?</span></summary>
+      <div class="a">
+        <ol>
+          <li>In <b>Settings</b>, open <b>Bills &amp; recurring</b>. From version 1.4.0 it&rsquo;s called <b>Bills &amp; Income</b>.</li>
+          <li>Tap <b>Add a bill or income</b>.</li>
+          <li>Choose how often it repeats: weekly, every 2 weeks, monthly or yearly.</li>
+        </ol>
+        <p>Income is added on its date, once you open Budget. Bills wait in your list for you to tick when you&rsquo;ve paid them. Budget doesn&rsquo;t pay bills for you.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I skip a bill this month?</span></summary>
+      <div class="a">
+        <p>Find it in your bills list and tap <b>Skip</b>. If you change your mind, tap <b>Undo skip</b> the same month.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I get a reminder?</span></summary>
+      <div class="a">
+        <p>Open <b>Calendar</b>, choose a day and tap <b>Add item for this day</b>. Turn on <b>Remind me the day before</b>. It&rsquo;s set for 9am.</p>
+        <p><b>In version 1.1.0, this notification may not arrive.</b> Please use your phone&rsquo;s own calendar for anything important until you have version 1.4.0, which fixes this and lets each bill have its own reminder.</p>
+        <p>If a reminder doesn&rsquo;t arrive in version 1.4.0 or later, check that notifications are allowed for Budget in your phone&rsquo;s settings.</p>
+      </div>
+      </details>
 
-    <div class="q">
-      <h3>How do I edit or delete an entry?</h3>
-      <p>Open the Activity tab and tap the entry. Change any detail and tap Save changes, or tap Remove entry to delete it.</p>
-    </div>
+    <h2 id="savings">Savings and debt</h2>
+      <details>
+      <summary><span>How do savings goals work?</span></summary>
+      <div class="a">
+        <p>Open <b>Savings goals</b> in Settings and tap <b>New goal</b>. Give it a name and a target. When you put money aside, tap <b>Add</b> beside the goal.</p>
+        <p>Budget keeps the record. The money itself stays wherever you keep it.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I add a credit card or loan?</span></summary>
+      <div class="a">
+        <ul>
+          <li><b>Credit card:</b> add it under <b>Accounts</b> as a credit card. It then appears in <b>Debt payoff</b> too.</li>
+          <li><b>Loan:</b> add it under <b>Debt payoff</b>.</li>
+        </ul>
+        <p>Enter the interest rate and minimum payment to see about how long it could take to pay off. It&rsquo;s an estimate, not financial advice.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I record a debt payment?</span></summary>
+      <div class="a">
+        <p>In <b>Debt payoff</b>, tap <b>Pay</b> beside the debt. This records the payment in Budget. Please make the real payment with your bank or lender.</p>
+      </div>
+      </details>
 
-    <div class="q">
-      <h3>How do recurring bills and income work?</h3>
-      <p>Set up anything that repeats, such as rent, a pay check, or a subscription, once under Settings &gt; Bills &amp; recurring (monthly, weekly, fortnightly, or yearly). They all appear together in one list. Each month, tick a bill as you pay it so it comes out of what is left; you can skip or undo anytime. Bills that are not due yet show &ldquo;next&rdquo; and become tickable automatically once that month arrives.</p>
-    </div>
+    <h2 id="backup">Backup and new phone</h2>
+      <details>
+      <summary><span>Where is my information kept?</span></summary>
+      <div class="a">
+        <p>On your phone. We never see it. Read more in the <a href="privacy-policy.html">privacy policy</a>.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I save a backup?</span></summary>
+      <div class="a">
+        <ol>
+          <li>In <b>Settings</b>, tap <b>Export a backup</b>.</li>
+          <li>Choose where to save the file. Pick somewhere you can reach if you lose your phone, such as iCloud Drive or Google Drive.</li>
+        </ol>
+        <p>The backup is a readable file with your money records in it, so keep it somewhere private.</p>
+      </div>
+      </details>
+      <details id="new-phone">
+      <summary><span>How do I move to a new phone?</span></summary>
+      <div class="a">
+        <ol>
+          <li>On your old phone, tap <b>Export a backup</b> and save the file.</li>
+          <li>Install Budget on your new phone, and enter your name to begin.</li>
+          <li>In <b>Settings</b>, tap <b>Import a backup</b> and choose the file.</li>
+        </ol>
+        <p>Importing replaces everything already in Budget on that phone. If there&rsquo;s anything there you want to keep, export a backup of it first. From version 1.4.0, you can also tap <b>Undo last import</b>.</p>
+        <p>Already paid? See <a href="#restore">how to restore your unlock</a>.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>What happens if I delete the app?</span></summary>
+      <div class="a">
+        <p>Your entries are deleted from that phone. Please export a backup first. Without a backup, we can&rsquo;t bring them back, because we never have a copy.</p>
+      </div>
+      </details>
 
-    <div class="q">
-      <h3>How do savings goals work?</h3>
-      <p>On the Savings screen, tap New goal and give it a name, target, and optional starting balance. To add money, either tap Add next to the goal, or use Home &gt; Log &gt; Transfer and choose the goal as the destination. The goal&rsquo;s ring fills as you get closer.</p>
-    </div>
+    <h2 id="trial">Free trial and payment</h2>
+      <details>
+      <summary><span>How much does Budget cost?</span></summary>
+      <div class="a">
+        <p>Budget is free to download, and everything is free for 14 days. After that, a one-time <b>Lifetime Unlock</b> lets you keep adding new entries. You&rsquo;ll see the price in the app before you buy.</p>
+        <p>There is no subscription, and there are no ads.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I start the free trial?</span></summary>
+      <div class="a">
+        <p>Tap <b>Start my free 14 days</b> when you first set up Budget, or later in <b>Settings</b>, under <b>Budget Lifetime</b>.</p>
+        <p>On iPhone, the App Store asks you to confirm a free item. You won&rsquo;t be charged when the trial ends.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>What happens after 14 days?</span></summary>
+      <div class="a">
+        <p>Everything you&rsquo;ve added stays. You can still view, edit and export it.</p>
+        <p>Adding new entries needs the Lifetime Unlock. Repeating bills and income pause too, and this month&rsquo;s fill in again once you unlock.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I buy the Lifetime Unlock?</span></summary>
+      <div class="a">
+        <p>In <b>Settings</b>, open <b>Budget Lifetime</b> and tap <b>Unlock for life</b>. You pay once, through the App Store or Google Play. We never see your card details.</p>
+      </div>
+      </details>
+      <details id="restore">
+      <summary><span>How do I restore my unlock?</span></summary>
+      <div class="a">
+        <ol>
+          <li>Use the same Apple or Google account you bought it with.</li>
+          <li>In <b>Settings</b>, open <b>Budget Lifetime</b>.</li>
+          <li>Tap <b>Restore purchases</b>.</li>
+        </ol>
+      </div>
+      </details>
+      <details>
+      <summary><span>I had Budget before the free trial began. Do I need to pay?</span></summary>
+      <div class="a">
+        <p>No. Everything stays unlocked for you.</p>
+        <p><b>iPhone:</b> if Budget doesn&rsquo;t show this, tap <b>Restore purchases</b>.</p>
+        <p><b>Android:</b> if you change phones or reinstall Budget, email me and I&rsquo;ll help.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I ask for a refund?</span></summary>
+      <div class="a">
+        <p>Apple and Google handle refunds.</p>
+        <p><b>iPhone:</b> visit <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+        <p><b>Android:</b> see <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Google Play&rsquo;s refund help</a>.</p>
+      </div>
+      </details>
 
-    <div class="q">
-      <h3>What does the Calendar do?</h3>
-      <p>The Calendar shows your bills and reminders by day: green for paid or done, gold for due, and red for overdue. Add your own reminder and, if you like, turn on a nudge the day before it is due.</p>
-    </div>
+    <h2 id="new">Scan, Say it and Search</h2>
+    <p>These are new in version 1.4.0. If you can&rsquo;t see them yet, the update hasn&rsquo;t reached your phone.</p>
+      <details>
+      <summary><span>How do I scan a receipt? <span class="small">iPhone</span></span></summary>
+      <div class="a">
+        <ol>
+          <li>On <b>Home</b>, tap <b>Scan receipt</b>.</li>
+          <li>Lay the receipt flat in good light and scan it.</li>
+          <li>Check the shop, date and total, choose a category, then save.</li>
+        </ol>
+        <p>Budget fills in what it can read. Please check the amount, because a faded or creased receipt can be misread.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I scan a bill? <span class="small">iPhone</span></span></summary>
+      <div class="a">
+        <p>On <b>Home</b>, tap <b>Scan bill</b>. Scan a paper bill, or choose a PDF or a screenshot. Then check the company, amount and due date before you save.</p>
+        <p>If you save bank details with a bill, check every number against the bill before you pay.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How does Say it work? <span class="small">iPhone, iOS 26 or later</span></span></summary>
+      <div class="a">
+        <p>On <b>Home</b>, tap <b>Say it</b> and say something like &ldquo;Lunch was 12 dollars&rdquo;. Check what it heard, choose the category and account, then save.</p>
+        <p>You can also say &ldquo;Hey Siri, log spending in Budget&rdquo;. This works on earlier iOS versions too.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>How do I find an old entry?</span></summary>
+      <div class="a">
+        <p>Open <b>Activity</b> and tap the magnifying glass. Search by name, category, account or amount. It looks through every month.</p>
+      </div>
+      </details>
+      <details>
+      <summary><span>I&rsquo;ve been away for a while. How do I catch up?</span></summary>
+      <div class="a">
+        <p>There&rsquo;s no need to fill in every missed day. In <b>Settings</b>, open <b>Welcome Back</b>. It asks about unpaid bills and what&rsquo;s in your accounts now, then you carry on from today. You can undo it.</p>
+      </div>
+      </details>
 
-    <div class="q">
-      <h3>How do accounts, credit cards, and transfers work?</h3>
-      <p>Under Settings &gt; Accounts you can add your bank, cash, and credit-card accounts and see each balance. Use Transfer to move money between accounts, pay down a credit card, or add to a savings goal. Credit cards also appear in Debt payoff, so you can track paying them down.</p>
-    </div>
-
-    <div class="q">
-      <h3>How do I move between months?</h3>
-      <p>Use the arrows near the top of the Home screen to step back to a past month or ahead to what is coming. The dashboard, budget, and activity all follow the month you are viewing.</p>
-    </div>
-
-    <div class="q">
-      <h3>Where is my data kept? Can I back it up?</h3>
-      <p>Everything lives on your phone. Nothing is sent to a server, and there is no account to sign into, so your numbers stay completely private.</p>
-      <p>To make a backup, open Settings &gt; Export a backup: Budget creates a file and lets you choose where to keep it. To move to a new phone, use Import a backup to restore that file.</p>
-    </div>
-
-    <div class="q">
-      <h3>Does it cost anything? Are there ads?</h3>
-      <p>Budget is free to download, and every feature is free for 14 days. After that, a one-time Lifetime Unlock lets you keep adding new entries, with no subscription. Viewing, editing, and exporting your data are never locked. If you bought Budget before it became free, everything stays unlocked for life with nothing more to pay. No ads, ever, and no data is collected or sold.</p>
-    </div>
-
-    <div class="q">
-      <h3>How does the free trial work?</h3>
-      <p>When you first set up Budget, tap Start my free 14 days. Every feature is open for 14 days, with nothing to pay and no card needed. You can see how many days are left in Settings &gt; Budget Lifetime.</p>
-      <p>When the 14 days are over, everything you have entered stays right where it is. You can still view, edit, and export it all. Only adding new entries needs the Lifetime Unlock.</p>
-    </div>
-
-    <div class="q">
-      <h3>How do I buy the Lifetime Unlock?</h3>
-      <p>Open Settings &gt; Budget Lifetime and tap Unlock for life. It is a one-time payment, not a subscription. The payment is handled by the App Store on iPhone or Google Play on Android, and Budget never sees your card or account details.</p>
-    </div>
-
-    <div class="q">
-      <h3>I already have the unlock. How do I get it back on a new phone?</h3>
-      <p>Sign in to the new phone with the same Apple Account or Google Account you used to buy it. Then open Settings &gt; Budget Lifetime and tap Restore purchases. On Android, Budget usually finds your unlock on its own when it opens.</p>
-      <p>Your entries move separately: use Export a backup on your old phone, then Import a backup on the new one.</p>
-    </div>
-
-    <div class="q">
-      <h3>Can I get a refund?</h3>
-      <p>Refunds are handled by Apple or Google, so they can look after it for you. On iPhone, visit <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>. On Android, see <a href="https://support.google.com/googleplay/answer/2479637" target="_blank" rel="noopener">Google Play&rsquo;s refund help</a>.</p>
-    </div>
-
-    <div class="q">
-      <h3>How do I switch to dark mode?</h3>
-      <p>Open Settings &gt; Appearance and choose System, Light, or Dark. System follows your phone&rsquo;s own setting.</p>
-    </div>
-
-    <h2>Still need a hand?</h2>
-
-    <div class="contact">
-      <h3>Email support</h3>
-      <p>I read every message and usually reply within one day. Tell me your device and what happened, and I will help.<br>
-      Email: <a href="mailto:guanyincitta26@gmail.com">guanyincitta26@gmail.com</a></p>
-    </div>
-
-    <div class="contact">
-      <h3>Your privacy, plainly</h3>
-      <p>Budget collects no personal data. Your transactions, budgets, and goals are stored on your device, and we never see them. No sign-up, no tracking, no advertising. See the full <a href="privacy-policy.html">privacy policy</a> for details.</p>
+    <h2 id="contact">Still need a hand?</h2>
+    <div class="card">
+      <p>I read every message and usually reply within one day. It helps to tell me:</p>
+      <ul class="plain">
+        <li>your phone, such as iPhone 15 or Samsung Galaxy</li>
+        <li>what you were trying to do, and what happened</li>
+      </ul>
+      <p>Please don&rsquo;t send bank details, card numbers or passwords.</p>
+      <p><a class="btn" href="mailto:guanyincitta26@gmail.com?subject=Help%20with%20Budget">Email support</a></p>
+      <p class="small">Or write to guanyincitta26@gmail.com</p>
     </div>
 
     <a class="home home--bottom" href="./"><span aria-hidden="true">&larr;</span>Back to Budget home</a>
 
-    <p class="foot">Budget &middot; Help &amp; Support &middot; Updated October 2026</p>
+    <p class="foot">Budget Help &amp; Support &middot; <a href="privacy-policy.html">Privacy policy</a> &middot; Updated 29 December 2026</p>
   </main>
+  <script>(function(){function f(){var d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==="DETAILS"){d.open=true;d.scrollIntoView()}}f();addEventListener("hashchange",f)})()</script>
 </body>
 </html>
